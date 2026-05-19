@@ -1,0 +1,8 @@
+{
+  "admin": {
+    "password": "ADMIN_SNIPER_99",
+    "is_premium": true,
+    "searches_left": 99999,
+    "pending_tx": ""
+  }
+}
